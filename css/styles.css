@@ -12,7 +12,7 @@ body {
   align-items: center;
   width: 100%;
   height: 100vh;
-  background-color: #181818;
+  background-color: #ffffff;
 }
 
 .logo {
@@ -27,7 +27,7 @@ body {
 
 .container-input span {
   font-size: 22px;
-  color: #fff;
+  color: #000000;
 }
 
 .slider {
@@ -35,7 +35,7 @@ body {
   height: 18px;
   margin-top: 8px;
   border-radius: 5px;
-  background-color: #dfdfdf;
+  background-color: #000000;
   cursor: pointer;
   outline: none;
   -webkit-appearance: none;
@@ -48,8 +48,8 @@ body {
   margin-top: 40px;
   border: 0;
   border-radius: 4px;
-  color: #fff;
-  background-color: #3eb72b;
+  color: #000000;
+  background-color: #ff37d4;
   cursor: pointer;
   transition: 300ms;
 }
@@ -72,7 +72,7 @@ body {
   font-size: 28px;
   margin-top: 24px;
   margin-bottom: 8px;
-  color: #fff;
+  color: #000000;
 }
 
 .password {
@@ -82,7 +82,7 @@ body {
   height: 60px;
   border-radius: 5px;
   border: 1px solid #313131;
-  color: #fff;
+  color: #000000;
   background-color: rgba(0, 0, 0, 0.4);
   transition: 500ms;
 }
@@ -98,7 +98,7 @@ body {
   top: 20px;
   padding: 6px 8px;
   border-radius: 5px;
-  color: #fff;
+  color: #000000;
   background-color: rgb(15, 15, 15);
   visibility: hidden;
   opacity: 0;
